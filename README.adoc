@@ -32,7 +32,7 @@ The source code is released under the MIT license.
 == C/C++: Using the SICK GenIStreamC library
 
 GenIStreamC is an SDK from SICK that provides an easy-to-use programming interface for accessing GigE Vision and GenICam–based Visionary cameras.
-The library binaries, development files and documentation are distributed through a dedicated repository link:https://gitlab.sickcn.net/bcap/bu-mobile-perception/systemintegration/sick_visionary_gev_base[sick_visionary_gev_base]. Refer to its link:https://gitlab.sickcn.net/bcap/bu-mobile-perception/systemintegration/sick_visionary_gev_base/-/blob/1.0.0/documentation/GettingStarted.adoc[GettingStarted document] for all required instructions - system requirements, package structure and build instructions and in particular pointers to the library reference and other documentation.
+The library binaries, development files and documentation are distributed through a dedicated repository link:https://github.com/SICKAG/sick_visionary_gev_base[sick_visionary_gev_base]. Refer to its GettingStarted document link:https://github.com/SICKAG/sick_visionary_gev_base/blob/1.0.0/documentation/GettingStarted.adoc[here] for all required instructions - system requirements, package structure and build instructions and in particular pointers to the library reference and other documentation.
 
 [[quick-start]]
 === C++ quick start
